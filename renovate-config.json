@@ -47,6 +47,12 @@
       "matchUpdateTypes": ["patch"],
       "groupName": "kubernetes",
       "groupSlug": "kubernetes-patch"
+    },
+    {
+      "description": "chokidar 4.0.2 and 4.0.3 were published without the provenance 4.0.0 and 4.0.1 carry, so installs reject them; skip both until a later 4.x ships with provenance",
+      "matchPackageNames": ["chokidar"],
+      "matchCurrentVersion": "/^4\\./",
+      "allowedVersions": "!/^4\\.0\\.[23]$/"
     }
   ]
 }
