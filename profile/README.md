@@ -32,7 +32,7 @@ Milo solves these problems with a production-ready, extensible platform so you s
 | Platform extensibility | Provider framework for integrating auth (Zitadel), authorization (OpenFGA), billing, and more |
 | Cross-cluster operations | Multi-cluster runtime for managing resources across infrastructure and control-plane clusters |
 
-If you'd like to learn more, check out the [Milo repository](https://github.com/datum-cloud/milo) or visit [datum.net](https://www.datum.net).
+If you'd like to learn more, check out the [Milo repository](https://github.com/milo-os/milo) or visit [datum.net](https://www.datum.net).
 
 ---
 
@@ -60,7 +60,7 @@ Milo is a modular platform. Each service can be deployed independently or togeth
 ### Operations & reliability
 
 - [**compliance**](https://github.com/milo-os/compliance) — Tracks third-party vendors and automates public subprocessor disclosures.
-- [**fraud**](https://github.com/milo-os/fraud) — Risk scoring and fraud detection for users and transactions.
+- [**fraud**](https://github.com/milo-os/fraud) — Risk scoring and fraud detection for user sign-ups.
 
 ### Networking & infrastructure
 
