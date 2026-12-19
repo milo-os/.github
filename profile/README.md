@@ -61,11 +61,9 @@ Milo is a modular platform. Each service can be deployed independently or togeth
 
 - [**compliance**](https://github.com/milo-os/compliance) — Tracks third-party vendors and automates public subprocessor disclosures.
 - [**fraud**](https://github.com/milo-os/fraud) — Risk scoring and fraud detection for users and transactions.
-- [**incidents**](https://github.com/milo-os/incidents) — Incident management, backed by Grafana IRM.
 
 ### Networking & infrastructure
 
-- [**cosmos**](https://github.com/milo-os/cosmos) — Declarative network configuration
 - [**ipam**](https://github.com/milo-os/ipam) — Allocates IP addresses and network prefixes on demand.
 
 ### Observability & activity
@@ -77,7 +75,6 @@ Milo is a modular platform. Each service can be deployed independently or togeth
 ### Search & discovery
 
 - [**search**](https://github.com/milo-os/search) — Find any resource across the platform, fast.
-- [**inventory**](https://github.com/milo-os/inventory) — A complete, up-to-date view of every asset across every project.
 
 ### Communication
 
