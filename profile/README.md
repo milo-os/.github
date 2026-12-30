@@ -32,7 +32,7 @@ Milo solves these problems with a production-ready, extensible platform so you s
 | Platform extensibility | Provider framework for integrating auth (Zitadel), authorization (OpenFGA), billing, and more |
 | Cross-cluster operations | Multi-cluster runtime for managing resources across infrastructure and control-plane clusters |
 
-If you'd like to learn more, check out the [Milo repository](https://github.com/datum-cloud/milo) or visit [datum.net](https://www.datum.net).
+If you'd like to learn more, check out the [Milo repository](https://github.com/milo-os/milo) or visit [datum.net](https://www.datum.net).
 
 ---
 
@@ -60,12 +60,10 @@ Milo is a modular platform. Each service can be deployed independently or togeth
 ### Operations & reliability
 
 - [**compliance**](https://github.com/milo-os/compliance) — Tracks third-party vendors and automates public subprocessor disclosures.
-- [**fraud**](https://github.com/milo-os/fraud) — Risk scoring and fraud detection for users and transactions.
-- [**incidents**](https://github.com/milo-os/incidents) — Incident management, backed by Grafana IRM.
+- [**fraud**](https://github.com/milo-os/fraud) — Risk scoring and fraud detection for user sign-ups.
 
 ### Networking & infrastructure
 
-- [**cosmos**](https://github.com/milo-os/cosmos) — Declarative network configuration
 - [**ipam**](https://github.com/milo-os/ipam) — Allocates IP addresses and network prefixes on demand.
 
 ### Observability & activity
@@ -77,7 +75,6 @@ Milo is a modular platform. Each service can be deployed independently or togeth
 ### Search & discovery
 
 - [**search**](https://github.com/milo-os/search) — Find any resource across the platform, fast.
-- [**inventory**](https://github.com/milo-os/inventory) — A complete, up-to-date view of every asset across every project.
 
 ### Communication
 
