@@ -32,7 +32,7 @@ Milo solves these problems with a production-ready, extensible platform so you s
 | Platform extensibility | Provider framework for integrating auth (Zitadel), authorization (OpenFGA), billing, and more |
 | Cross-cluster operations | Multi-cluster runtime for managing resources across infrastructure and control-plane clusters |
 
-If you'd like to learn more, check out the [Milo repository](https://github.com/milo-os/milo) or visit [datum.net](https://www.datum.net).
+If you'd like to learn more, check out the [Milo repository](https://github.com/milo-os/milo) or visit [milo-os.com](https://www.milo-os.com).
 
 ---
 
@@ -54,6 +54,7 @@ Milo is a modular platform. Each service can be deployed independently or togeth
 ### Finance & monetization
 
 - [**billing**](https://github.com/milo-os/billing) — Tracks who pays for what — billing accounts and their links to projects.
+- [**stripe-provider**](https://github.com/milo-os/stripe-provider) — Payment methods, powered by Stripe.
 - [**amberflo-provider**](https://github.com/milo-os/amberflo-provider) — Usage-based metering and invoicing, powered by Amberflo.
 - [**ramp-provider**](https://github.com/milo-os/ramp-provider) — Keeps vendor accounting in sync with Ramp.
 
@@ -81,13 +82,21 @@ Milo is a modular platform. Each service can be deployed independently or togeth
 - [**resend-provider**](https://github.com/milo-os/resend-provider) — Transactional email delivery, powered by Resend.
 - [**loops-provider**](https://github.com/milo-os/loops-provider) — Lifecycle email campaigns, powered by Loops.
 
+### Support & feedback
+
+- [**assistant**](https://github.com/milo-os/assistant) — An AI assistant that answers questions about your project in plain language.
+- [**feedback**](https://github.com/milo-os/feedback) — Feedback, votes, and a public roadmap.
+
+See [all repositories](https://github.com/orgs/milo-os/repositories) for the full list.
+
 ---
 
 ## 🤝 Get involved
 
 Milo is built in the open and we welcome contributors of all kinds.
 
-- Join the conversation on [Discord](https://link.datum.net/discord) or [GitHub Discussions](https://link.datum.net/discussions).
-- Follow [Datum on LinkedIn](https://www.linkedin.com/company/datum-cloud/) for updates.
-- Read the [Datum blog](https://www.datum.net/blog/) for engineering deep-dives and product news.
-- Open an issue or pull request in any of the repos above — we'd love to work with you.
+- **Contribute:** Start with our [contributing guide](https://github.com/milo-os/.github/blob/main/CONTRIBUTING.md). [How we build](https://github.com/datum-cloud/.github/blob/main/DEVELOPMENT.md) covers design, testing, and releases.
+- **Talk to us:** Join [Discord](https://link.datum.net/discord) or start a [GitHub Discussion](https://github.com/orgs/datum-cloud/discussions).
+- **Follow along:** See what's next on the [roadmap](https://www.milo-os.com/roadmap/) and what shipped in the [changelog](https://www.milo-os.com/changelog/).
+- **Report a vulnerability:** Follow our [security policy](https://github.com/datum-cloud/.github/blob/main/SECURITY.md).
+- **Keep up:** Read the [Datum blog](https://www.datum.net/blog/) or follow [Datum on LinkedIn](https://www.linkedin.com/company/datum-cloud/).
